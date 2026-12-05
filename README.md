@@ -39,4 +39,4 @@
 
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nishan756&" alt="nishan756" /></p>
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=nishan756&theme=0)](https://git-wrapped.com/profiles/nishan756)
+<p><img align="center" src="https://git-wrapped.com/api/github/wrapped-card?username=nishan756&theme=0"/></p>p
