@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ata Alahy Nishan</h1>
 <h3 align="center">A passionate Back-End developer from Bangladesh. Focusing on scalable systems</h3>
+<p><img align="center" src="https://git-wrapped.com/api/github/wrapped-card?username=nishan756&theme=0"/></p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nishan756&label=Profile%20views&color=0e75b6&style=flat" alt="nishan756" /> </p>
 
@@ -39,4 +40,3 @@
 
 
 <!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nishan756&" alt="nishan756" /></p> -->
-<p><img align="center" src="https://git-wrapped.com/api/github/wrapped-card?username=nishan756&theme=0"/></p>p
