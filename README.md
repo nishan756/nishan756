@@ -10,7 +10,7 @@
 
 - 🌱 I’m currently learning **System Design**
 
-- 📝 I regularly write articles on [https://devnishan.hashnode.dev/](Dev Nishan's Article)
+- 📝 I regularly write articles on [https://devnishan.hashnode.dev/](devnishan.hashnode.dev)
 
 - 💬 Ask me about **Django , Python ,Java , MySQL , Redis , Operating System theory , Ubuntu ,Computer Architecture , System Design concepts**
 
